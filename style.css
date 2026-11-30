@@ -115,16 +115,23 @@ h1 span {
 
 .nav-inner {
   display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-  padding: 12px 0;
+  flex-wrap: nowrap;
+  gap: 12px;
+  padding: 8px 0;
   justify-content: flex-start;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.nav-inner::-webkit-scrollbar {
+  display: none;
 }
 
 .nav-inner a {
   color: var(--muted);
-  font-size: 0.98rem;
+  font-size: 0.82rem;
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .nav-inner a:hover {
@@ -176,6 +183,20 @@ h3 {
   font-size: 1rem;
   color: var(--muted);
   font-weight: 600;
+}
+
+#publications .pub-section-title {
+  margin: 36px 0 18px;
+  padding: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 1.15rem;
+  line-height: 1.5;
+  font-weight: 700;
+}
+
+#publications h2 + .pub-section-title {
+  margin-top: 8px;
 }
 
 p {
@@ -362,7 +383,7 @@ strong {
   }
 
   .nav-inner {
-    gap: 12px;
+    gap: 10px;
     justify-content: flex-start;
   }
 
